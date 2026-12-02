@@ -1,0 +1,7 @@
+{
+  "name": "grill-me",
+  "version": "1.0.0",
+  "description": "Skill que te interroga una pregunta a la vez hasta que tu idea, plan o proyecto no tenga huecos, y al final te deja las decisiones por escrito.",
+  "author": { "name": "Carlos Domínguez · Imperio Agéntico" },
+  "license": "MIT"
+}

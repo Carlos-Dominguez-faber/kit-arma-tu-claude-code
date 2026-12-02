@@ -1,0 +1,8 @@
+{
+  "name": "medidor-contexto",
+  "version": "1.0.0",
+  "description": "Franja arriba del prompt con cuánto contexto llevas: verde hasta 50 %, amarilla hasta 75 %, roja después, con botón Compactar.",
+  "author": { "name": "Carlos Domínguez · Imperio Agéntico" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
