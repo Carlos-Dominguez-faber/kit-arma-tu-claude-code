@@ -8,6 +8,7 @@ El regalo de la masterclass **«Arma tu Claude Code en vivo»** de Imperio Agén
 | 🔥 **grill-me** (skill) | Claude te interroga una pregunta a la vez hasta que tu idea o plan no tenga huecos, y te deja las decisiones por escrito |
 | 🔌 [¿MCP o CLI?](guias/mcp-o-cli.md) | El cuadro para decidir cuál usar, con 12 apps de ejemplo |
 | 🧭 [Guía de Projects](guias/guia-projects.md) | Cómo configurar un Project antes de mandarle trabajo real, con plantillas |
+| 📁 [Carpetas y contexto](guias/carpetas-y-contexto.md) | Cómo organizar clientes y proyectos para que cada proyecto sepa quién es el cliente |
 | 📄 [Plantilla de CLAUDE.md](guias/plantilla-CLAUDE.md) | Las 5 líneas que Claude lee al empezar cada sesión |
 
 ## Instálalo en 1 minuto
